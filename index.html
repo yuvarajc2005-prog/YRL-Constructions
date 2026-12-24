@@ -34,7 +34,7 @@
         </span>
         <span class="brand-text">
           <strong>YPL Constructions</strong>
-          <span>Bengaluru &middot; Est. 2022</span>
+          <span>Richard &middot; Principal &middot; Bengaluru</span>
         </span>
       </a>
 
@@ -130,9 +130,9 @@
 
         <!-- Right: Editorial Headline & Studio Ledger -->
         <div class="hero-copy">
-          <div class="hero-meta-line">
-            <span class="hero-badge"><span class="dot" aria-hidden="true"></span>Independent Homes &amp; Villas &middot; Bengaluru</span>
-            <span class="hero-folio">Monograph &rsquo;26</span>
+           <div class="hero-meta-line">
+             <span class="hero-badge"><span class="dot" aria-hidden="true"></span>Richard &middot; Principal &middot; Independent Homes &amp; Villas</span>
+             <span class="hero-folio">Monograph &rsquo;26</span>
           </div>
 
           <h1>Homes in Bengaluru, <em>built the way they were drawn</em></h1>
@@ -168,6 +168,89 @@
     </section>
 
     <!-- ================================================================
+         New Interactive Package Matrix
+         ================================================================ -->
+    <section class="package-band" id="packages">
+      <div class="container">
+        <div class="package-intro reveal">
+          <div>
+            <span class="eyebrow">Package guide</span>
+            <h2>Choose the finish level for your home</h2>
+          </div>
+          <p class="lede">A rough guide at package rates. Your final quote follows the drawings and a site visit.</p>
+        </div>
+
+        <div class="package-picker reveal" role="tablist" aria-label="Choose a construction package">
+          <button type="button" class="package-tab" role="tab" aria-selected="false" data-package="basic">
+            <span>Basic</span><strong>&#8377;1,850</strong><small>/ sq.ft</small>
+          </button>
+          <button type="button" class="package-tab" role="tab" aria-selected="false" data-package="essential">
+            <span>Essential</span><strong>&#8377;2,150</strong><small>/ sq.ft</small>
+          </button>
+          <button type="button" class="package-tab active" role="tab" aria-selected="true" data-package="signature">
+            <i>Most chosen</i><span>Signature</span><strong>&#8377;2,450</strong><small>/ sq.ft</small>
+          </button>
+          <button type="button" class="package-tab" role="tab" aria-selected="false" data-package="prestige">
+            <span>Prestige</span><strong>&#8377;2,750</strong><small>/ sq.ft</small>
+          </button>
+        </div>
+
+        <div class="package-current reveal" aria-live="polite">
+          <span>Selected package</span>
+          <strong id="packageCurrentName">Signature</strong>
+          <b id="packageCurrentRate">&#8377;2,450 / sq.ft</b>
+          <em>Click a package to compare inclusions</em>
+        </div>
+
+        <div class="package-table reveal" role="table" aria-label="Package material allowances">
+          <div class="package-row package-heading" role="row">
+            <div role="columnheader">Service</div>
+            <div role="columnheader" data-col="basic">Basic</div>
+            <div role="columnheader" data-col="essential">Essential</div>
+            <div role="columnheader" class="is-selected" data-col="signature">Signature</div>
+            <div role="columnheader" data-col="prestige">Prestige</div>
+          </div>
+          <div class="package-row" role="row">
+            <div class="service-name" role="rowheader">Steel</div>
+            <div data-col="basic">A One Gold / RD Gold</div><div data-col="essential">Kamdhenu / Meenakshi</div><div class="is-selected" data-col="signature">JSW / SAIL</div><div data-col="prestige">JSW / SAIL</div>
+          </div>
+          <div class="package-row" role="row">
+            <div class="service-name" role="rowheader">Cement</div>
+            <div data-col="basic">Priya / Ramco</div><div data-col="essential">ACC / Dalmia</div><div class="is-selected" data-col="signature">Birla Super / UltraTech</div><div data-col="prestige">Birla Super / UltraTech</div>
+          </div>
+          <div class="package-row" role="row">
+            <div class="service-name" role="rowheader">Living room floor</div>
+            <div data-col="basic">Vitrified tiles, &#8377;50/sq.ft</div><div data-col="essential">Premium vitrified, &#8377;100/sq.ft</div><div class="is-selected" data-col="signature">Large-format tiles, &#8377;150/sq.ft</div><div data-col="prestige">Luxury tiles or marble, &#8377;350/sq.ft</div>
+          </div>
+          <div class="package-row" role="row">
+            <div class="service-name" role="rowheader">Main door</div>
+            <div data-col="basic">Honne wood, up to &#8377;25,000</div><div data-col="essential">Teak wood, up to &#8377;35,000</div><div class="is-selected" data-col="signature">Designer teak, &#8377;50,000</div><div data-col="prestige">Designer teak, &#8377;60,000</div>
+          </div>
+          <div class="package-row" role="row">
+            <div class="service-name" role="rowheader">Windows</div>
+            <div data-col="basic">Aluminium, up to &#8377;250/sq.ft</div><div data-col="essential">uPVC, up to &#8377;350/sq.ft</div><div class="is-selected" data-col="signature">uPVC, up to &#8377;500/sq.ft</div><div data-col="prestige">uPVC, up to &#8377;750/sq.ft</div>
+          </div>
+          <div class="package-row" role="row">
+            <div class="service-name" role="rowheader">Sanitaryware</div>
+            <div data-col="basic">&#8377;15,000 per bathroom</div><div data-col="essential">&#8377;25,000 per bathroom</div><div class="is-selected" data-col="signature">&#8377;35,000 per bathroom</div><div data-col="prestige">&#8377;40,000 per bathroom</div>
+          </div>
+          <div class="package-row" role="row">
+            <div class="service-name" role="rowheader">Kitchen counter</div>
+            <div data-col="basic">Granite, &#8377;150/sq.ft</div><div data-col="essential">Granite, &#8377;250/sq.ft</div><div class="is-selected" data-col="signature">Granite, &#8377;300/sq.ft</div><div data-col="prestige">Granite or quartz, &#8377;450/sq.ft</div>
+          </div>
+          <div class="package-row" role="row">
+            <div class="service-name" role="rowheader">Interior paint</div>
+            <div data-col="basic">Asian Paints Tractor Shyne</div><div data-col="essential">Asian Paints Tractor Shyne</div><div class="is-selected" data-col="signature">Asian Paints Premium Emulsion</div><div data-col="prestige">Asian Paints Royale</div>
+          </div>
+          <div class="package-row" role="row">
+            <div class="service-name" role="rowheader">Elevation</div>
+            <div data-col="basic">Basic contemporary</div><div data-col="essential">Contemporary, cladding optional</div><div class="is-selected" data-col="signature">Cladding on selected areas</div><div data-col="prestige">Premium cladding on selected areas</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
          Chapter I: About Studio Manifesto (Asymmetric Editorial Spread)
          ================================================================ -->
     <section class="section about-band" id="about">
@@ -184,7 +267,7 @@
             <span class="eyebrow">The Studio</span>
             <h2>A design studio that builds</h2>
             <p class="about-pull">&ldquo;The person who draws your home answers for how it is built.&rdquo;</p>
-            <p class="lede">YPL Constructions was founded in 2022 by Santhosh, who leads every project as Principal. Architects, structural engineers and site teams work as one firm, so every proportion, lintel and finish survives the leap from sheet to site.</p>
+             <p class="lede">YPL Constructions was founded in 2022 by Richard, who leads every project as Principal. Architects, structural engineers and site teams work as one firm, so every proportion, lintel and finish survives the leap from sheet to site.</p>
             <p class="about-body">We build independent homes and villas across Bengaluru.</p>
 
             <div class="about-facts">
@@ -635,7 +718,7 @@
 
           <figure class="carousel-item">
             <div class="carousel-media">
-              <img class="lb-trigger" src="images/santhosh-living.webp" data-gallery="archive" data-index="2" data-cap="Double-height living room with a floating staircase and glass railing" alt="Double-height living room with a floating staircase and glass railing" loading="lazy">
+               <img class="lb-trigger" src="images/richard-living.webp" data-gallery="archive" data-index="2" data-cap="Double-height living room with a floating staircase and glass railing" alt="Double-height living room with a floating staircase and glass railing" loading="lazy">
             </div>
             <figcaption>
               <strong>A double-height living room</strong>

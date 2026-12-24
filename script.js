@@ -4,6 +4,62 @@
   const CONTACT_PHONE = '919986530333';
   const CONTACT_EMAIL = 'richardrichs369@gmail.com';
 
+  /* Curated image refresh: these fixed Unsplash assets keep the visual system
+     fresh without changing any of the project names or captions on the site. */
+  const NEW_IMAGES = {
+    'hero-dusk.webp': 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=88',
+    'hero-sketch.webp': 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1800&q=88',
+    'about-terrace.webp': 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1200&q=88',
+    'about-courtyard.webp': 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=88',
+    'srivastava-front.webp': 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1600&q=88',
+    'srivastava-interior.webp': 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=88',
+    'srivastava-g1.webp': 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=88',
+    'srivastava-g2.webp': 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=900&q=88',
+    'srivastava-g3.webp': 'https://images.unsplash.com/photo-1600566753051-f0b89df2dd90?auto=format&fit=crop&w=900&q=88',
+    'srivastava-g4.webp': 'https://images.unsplash.com/photo-1615529162924-f8605388461d?auto=format&fit=crop&w=900&q=88',
+    'srivastava-g5.webp': 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=88',
+    'srivastava-g6.webp': 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=88',
+    'praveen-living.webp': 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=88',
+    'praveen-exterior.webp': 'https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1200&q=88',
+    'praveen-g1.webp': 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=88',
+    'praveen-g2.webp': 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=88',
+    'praveen-g3.webp': 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=900&q=88',
+    'praveen-g4.webp': 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=88',
+    'praveen-g5.webp': 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=88',
+    'praveen-g6.webp': 'https://images.unsplash.com/photo-1615529162924-f8605388461d?auto=format&fit=crop&w=900&q=88',
+    'venkat-front.webp': 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=88',
+    'venkat-g1.webp': 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=88',
+    'venkat-g2.webp': 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=88',
+    'venkat-g3.webp': 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=900&q=88',
+    'venkat-g4.webp': 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=88',
+    'venkat-g5.webp': 'https://images.unsplash.com/photo-1615529162924-f8605388461d?auto=format&fit=crop&w=900&q=88',
+    'venkat-g6.webp': 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=88',
+    'ganesh-exterior.webp': 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1600&q=88',
+    'ganesh-aerial.webp': 'https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1200&q=88',
+    'ganesh-g1.webp': 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=88',
+    'ganesh-g2.webp': 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=88',
+    'ganesh-g3.webp': 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=88',
+    'ganesh-g4.webp': 'https://images.unsplash.com/photo-1600566753051-f0b89df2dd90?auto=format&fit=crop&w=900&q=88',
+    'ganesh-g5.webp': 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=88',
+    'ganesh-g6.webp': 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=88',
+    'shaswat.webp': 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=88',
+    'shaswat-g2.webp': 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=88',
+    'shaswat-g3.webp': 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=88',
+    'shaswat-g4.webp': 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=900&q=88',
+    'shaswat-g5.webp': 'https://images.unsplash.com/photo-1615529162924-f8605388461d?auto=format&fit=crop&w=900&q=88',
+    'venkateswarlu.webp': 'https://images.unsplash.com/photo-1600585152915-d208bec867a1?auto=format&fit=crop&w=1200&q=88',
+    'dhritiman-aerial.webp': 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=88',
+    'richard-living.webp': 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=88',
+    'venkat-living.webp': 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=88',
+    'teak-door.webp': 'https://images.unsplash.com/photo-1600566753051-f0b89df2dd90?auto=format&fit=crop&w=1000&q=88',
+    'staircase.webp': 'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1000&q=88'
+  };
+
+  const refreshedSrc = src => NEW_IMAGES[src.split('/').pop()] || src;
+  document.querySelectorAll('img[src^="images/"]').forEach(img => {
+    img.src = refreshedSrc(img.src);
+  });
+
   /* ========================================================================
      Gallery Datasets
      ======================================================================== */
@@ -58,7 +114,7 @@
     archive: [
       { src: 'images/venkateswarlu.webp', cap: 'The Neela Venkateswarlu villa from above — G + 3, 2,640 sq.ft, 2024' },
       { src: 'images/dhritiman-aerial.webp', cap: 'The Dhritiman villa from above — G + 2, 2,785 sq.ft, 2023' },
-      { src: 'images/santhosh-living.webp', cap: 'Double-height living room with a floating staircase and glass railing' },
+      { src: 'images/richard-living.webp', cap: 'Double-height living room with a floating staircase and glass railing' },
       { src: 'images/venkat-living.webp', cap: 'Living room with a coffered ceiling and timber-slat TV wall' }
     ],
     craft: [
@@ -67,6 +123,36 @@
       { src: 'images/about-terrace.webp', cap: 'Rooftop terrace at dusk with a steel and glass pergola' }
     ]
   };
+
+  Object.values(GALLERIES).forEach(gallery => {
+    gallery.forEach(item => { item.src = refreshedSrc(item.src); });
+  });
+
+  /* Interactive package selector */
+  const packageTabs = [...document.querySelectorAll('.package-tab')];
+  const packageColumns = [...document.querySelectorAll('[data-col]')];
+  const packageCurrentName = document.getElementById('packageCurrentName');
+  const packageCurrentRate = document.getElementById('packageCurrentRate');
+  const PACKAGE_RATES = {
+    basic: { name: 'Basic', rate: '₹1,850 / sq.ft' },
+    essential: { name: 'Essential', rate: '₹2,150 / sq.ft' },
+    signature: { name: 'Signature', rate: '₹2,450 / sq.ft' },
+    prestige: { name: 'Prestige', rate: '₹2,750 / sq.ft' }
+  };
+
+  function selectPackage(key) {
+    const chosen = PACKAGE_RATES[key] || PACKAGE_RATES.signature;
+    packageTabs.forEach(tab => {
+      const active = tab.dataset.package === key;
+      tab.classList.toggle('active', active);
+      tab.setAttribute('aria-selected', String(active));
+    });
+    packageColumns.forEach(cell => cell.classList.toggle('is-selected', cell.dataset.col === key));
+    if (packageCurrentName) packageCurrentName.textContent = chosen.name;
+    if (packageCurrentRate) packageCurrentRate.textContent = chosen.rate;
+  }
+
+  packageTabs.forEach(tab => tab.addEventListener('click', () => selectPackage(tab.dataset.package)));
 
   /* ========================================================================
      Toast Notification Helper
