@@ -1541,6 +1541,53 @@ body.drawer-open .drawer { transform: translateX(0); visibility: visible; transi
 
 .film-btn:hover { background: rgba(181, 130, 78, 0.3); }
 
+/* Architectural inspiration gallery */
+.inspiration-band {
+  background: var(--bg);
+  border-bottom: 1px solid var(--rule);
+}
+
+.inspiration-intro {
+  max-width: 720px;
+  margin-bottom: 32px;
+}
+
+.inspiration-intro h2 { margin: 0 0 12px; }
+.inspiration-intro .lede { margin: 0; }
+
+.inspiration-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.inspiration-item { min-width: 0; margin: 0; }
+
+.inspiration-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius-xs);
+  box-shadow: var(--shadow-sm);
+}
+
+.inspiration-item figcaption {
+  display: grid;
+  gap: 4px;
+  padding-top: 10px;
+}
+
+.inspiration-item figcaption strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.inspiration-item figcaption span {
+  color: var(--mute);
+  font-size: 11px;
+}
+
 /* Craftsmanship Staggered Spread */
 .craft-band {
   background: var(--paper);
@@ -2485,6 +2532,8 @@ footer.site-footer {
   .monograph-body,
   .home-card.is-flipped .monograph-body { grid-template-columns: 1fr; }
   .home-card.is-flipped .home-main-wrap { order: 0; }
+
+  .inspiration-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
   .craft-grid { grid-template-columns: 1fr 1fr; }
   .craft-copy { grid-column: 1 / -1; padding-right: 0; }
