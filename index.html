@@ -94,37 +94,15 @@
       </div>
 
       <div class="hero-shell">
-        <!-- Left: Framed Interactive Sketch <-> Built Comparator -->
-        <figure class="hero-visual" aria-label="Compare architectural sketch and contemporary home exterior">
+        <!-- Left: Featured Home -->
+        <figure class="hero-visual" aria-label="Contemporary Indian home exterior">
           <span class="reg-mark tl" aria-hidden="true">+</span>
           <span class="reg-mark tr" aria-hidden="true">+</span>
           <span class="reg-mark bl" aria-hidden="true">+</span>
           <span class="reg-mark br" aria-hidden="true">+</span>
 
-          <div class="compare-frame">
-            <span class="corner-tag left" id="tagLeft">Drawn</span>
-            <span class="corner-tag right" id="tagRight">Built</span>
-
-            <div class="compare-stage" id="compareStage">
-              <img class="compare-img" src="images/hero-front.jpeg" alt="Contemporary Indian home with a stone facade and planted entrance">
-              <div class="compare-overlay" id="compareOverlay">
-                <img class="compare-img" src="images/hero-sketch.webp" alt="Architectural ink and watercolour sketch of a contemporary Indian home">
-              </div>
-              <div class="compare-divider" id="compareDivider" aria-hidden="true"></div>
-              <div class="compare-handle" id="compareHandle" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18-6-6 6-6"/><path d="m15 6 6 6-6 6"/></svg>
-              </div>
-              <input class="compare-range" id="compareRange" type="range" min="0" max="100" value="0" aria-label="Slide to reveal the home exterior or sketch reference">
-            </div>
-
-            <div class="hero-visual-bar">
-              <figcaption class="hero-cap">Contemporary home exterior &mdash; drag to compare</figcaption>
-              <div class="view-pills" role="group" aria-label="View mode">
-                <button type="button" data-split="100">Sketch</button>
-                <button type="button" data-split="48">Split</button>
-                <button type="button" data-split="0" class="active">Built</button>
-              </div>
-            </div>
+          <div class="hero-image-frame">
+            <img class="hero-front-image" src="images/hero-front.jpeg" alt="Contemporary Indian home with a stone facade and planted entrance" fetchpriority="high">
           </div>
         </figure>
 

@@ -164,42 +164,6 @@
   });
 
   /* ========================================================================
-     Interactive Hero Sketch <-> Built Comparator
-     ======================================================================== */
-  const compareRange = document.getElementById('compareRange');
-  const compareOverlay = document.getElementById('compareOverlay');
-  const compareDivider = document.getElementById('compareDivider');
-  const compareHandle = document.getElementById('compareHandle');
-  const tagLeft = document.getElementById('tagLeft');
-  const tagRight = document.getElementById('tagRight');
-  const viewButtons = [...document.querySelectorAll('.view-pills button')];
-
-  function applySplit(val) {
-    const pct = Math.max(0, Math.min(100, Number(val)));
-    compareRange.value = pct;
-    compareOverlay.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
-    compareDivider.style.left = `${pct}%`;
-    compareHandle.style.left = `${pct}%`;
-    const edge = pct <= 2 || pct >= 98;
-    compareDivider.style.opacity = edge ? '0' : '1';
-    compareHandle.style.opacity = edge ? '0' : '1';
-    tagLeft.style.opacity = pct < 12 ? '0' : '1';
-    tagRight.style.opacity = pct > 88 ? '0' : '1';
-    viewButtons.forEach(btn => {
-      const target = Number(btn.dataset.split);
-      btn.classList.toggle('active', Math.abs(target - pct) < 12);
-    });
-  }
-
-  if (compareRange) {
-    compareRange.addEventListener('input', e => applySplit(e.target.value));
-    viewButtons.forEach(btn => {
-      btn.addEventListener('click', () => applySplit(btn.dataset.split));
-    });
-    applySplit(0);
-  }
-
-  /* ========================================================================
      Portfolio Filter Pills
      ======================================================================== */
   const filterBtns = [...document.querySelectorAll('.filter-btn')];
