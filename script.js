@@ -196,7 +196,7 @@
     viewButtons.forEach(btn => {
       btn.addEventListener('click', () => applySplit(btn.dataset.split));
     });
-    applySplit(48);
+    applySplit(0);
   }
 
   /* ========================================================================
